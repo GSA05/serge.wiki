@@ -3,8 +3,8 @@
 в оригинальный Serge в папку lib/Serge/Sync/Plugin/TranslationService/
 3) Установите CLI утилиту SmartCAT-sync (https://github.com/GSA05/SmartCAT-sync)
 4) Настройте конфиг .serge для проекта примерно следующим образом:
-    ts
-    {
+     ts
+     {
         # (STRING) TS plugin name
         plugin                      smartCAT
 
@@ -27,4 +27,4 @@
             # Absolute path to ts_files
             po_path                 C:\Projects\Serge\Test\po
         }
-    }
+     }
